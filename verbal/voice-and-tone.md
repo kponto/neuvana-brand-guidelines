@@ -78,6 +78,15 @@ Longer sentences are allowed when they carry information, not padding. Structure
 **Rhetorical devices**  
 Light use of devices from *The Elements of Eloquence* (Forsyth) is preferred when they sharpen the line without becoming decorative: call and response, antithesis, polyptoton, rule of threes, and short concrete lists. These sit inside the existing light-edge attribute. Use them to set up a benefit or contrast; do not use them as the main content. Rule of threes applies to problems, features, benefits, or actions (“lets you a, b, and c”).
 
+**Sentence connections**  
+Keep a clause in the same sentence when it is pure identification or tight modification of what was just named (appositives, “and” links that complete the same claim). Separate it into its own sentence when the next piece is a distinct result, consequence, or definitional label that should stand clearly rather than be subordinated.
+
+Avoid chopping a single logical connection into a list of short facts. Short sentences are appropriate for step-by-step instructions; elsewhere prefer the form that keeps the relationship intact when the relationship is the point.
+
+Examples:
+- Attach: “Xen’s patented headphones deliver stimulation at 30 Hz with a 200 µs pulse width, the frequency and pulse width used in peer-reviewed taVNS research.”
+- Separate: “The app’s preset modes use fixed waveforms. Every Sleep, Calm or Focus session runs the pattern it was designed for.”
+
 Stay inside the conversion sequence already defined above. Use approved primary messages from messaging.md for the outcome line. Treat “frame” as established after first use. Concrete day-parts and ordinary activities are preferred over abstract states.
 
 Reference sample (approved lines for marketing use; reuse or close variants permitted):
@@ -109,6 +118,7 @@ Unregulated stress weakens your nervous system’s signal, like Wi-Fi going thro
 - Plug it into any part of your day.
 - Turn off the day.
 - Train your frame with Neuvana Xen. / Strengthen your frame with Neuvana Xen.
+- Your body’s built-in brake pedal.
 
 ## Do / don't
 
