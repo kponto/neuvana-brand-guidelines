@@ -120,6 +120,17 @@ Unregulated stress weakens your nervous system’s signal, like Wi-Fi going thro
 - Train your frame with Neuvana Xen. / Strengthen your frame with Neuvana Xen.
 - Your body’s built-in brake pedal.
 
+## Never-say list
+
+Do not use these terms or close variants in any consumer-facing marketing, website, social, email, or ad copy—even in negative framing (e.g., “drug-free,” “no pills,” “no prescription needed”). The restriction exists to avoid implied indication expansion relative to the forthcoming FDA-cleared medical device.
+
+- drugs / drug-free
+- pills
+- supplements
+- prescription / no prescription / prescription needed
+
+If any item on this list (or a clear equivalent) appears in existing copy or in a draft, flag it explicitly and propose a replacement that does not invoke the category.
+
 ## Do / don't
 
 | Do | Don't |
@@ -133,10 +144,12 @@ Unregulated stress weakens your nervous system’s signal, like Wi-Fi going thro
 | Short steps: Pair. Start. Adjust. | Long instructional paragraphs in marketing sections |
 | Verbatims left unedited | Quotes rewritten into brand voice |
 | Use “the left earbud” only in technical docs, knowledge base, or user guides when explicitly covering setup, saline spray, or troubleshooting | Use “left earbud” or “your left earbud” in any marketing copy |
+| | Use “drug-free,” “pills,” “supplements,” or “prescription” (positive or negative) in any consumer marketing copy |
 
 ## Notes
 
 - Sleep, calm, and focus are real benefits. They can appear lower on the page or in the app. They should not carry the homepage hero.
 - “Train your nervous system for life” remains pending review. Prefer “train your frame” or “strengthen your frame.”
 - Do not use the phrase “left earbud” (or “your left earbud”) in marketing copy of any kind. Reserve “the left earbud” exclusively for technical documentation, knowledge-base articles, and user guides, and only when the text is explicitly covering setup, spraying saline, or troubleshooting.
+- Never-say items (drugs, pills, supplements, prescription) must be flagged on sight in any draft or existing page, with a replacement proposed that avoids the category entirely.
 - All customer-facing copy still goes through human review. Constraints.yaml overrides this file.
