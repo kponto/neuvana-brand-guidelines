@@ -132,9 +132,11 @@ Unregulated stress weakens your nervous system’s signal, like Wi-Fi going thro
 | “Nervous system regulation” / “gentle signal” | “Vagus nerve stimulation” or “VNS” on consumer surfaces |
 | Short steps: Pair. Start. Adjust. | Long instructional paragraphs in marketing sections |
 | Verbatims left unedited | Quotes rewritten into brand voice |
+| Use “the left earbud” only in technical docs, knowledge base, or user guides when explicitly covering setup, saline spray, or troubleshooting | Use “left earbud” or “your left earbud” in any marketing copy |
 
 ## Notes
 
 - Sleep, calm, and focus are real benefits. They can appear lower on the page or in the app. They should not carry the homepage hero.
 - “Train your nervous system for life” remains pending review. Prefer “train your frame” or “strengthen your frame.”
+- Do not use the phrase “left earbud” (or “your left earbud”) in marketing copy of any kind. Reserve “the left earbud” exclusively for technical documentation, knowledge-base articles, and user guides, and only when the text is explicitly covering setup, spraying saline, or troubleshooting.
 - All customer-facing copy still goes through human review. Constraints.yaml overrides this file.
