@@ -145,6 +145,7 @@ If any item on this list (or a clear equivalent) appears in existing copy or in 
 | Verbatims left unedited | Quotes rewritten into brand voice |
 | Use “the left earbud” only in technical docs, knowledge base, or user guides when explicitly covering setup, saline spray, or troubleshooting | Use “left earbud” or “your left earbud” in any marketing copy |
 | | Use “drug-free,” “pills,” “supplements,” or “prescription” (positive or negative) in any consumer marketing copy |
+| Use the Oxford comma in lists of three or more | Omit the serial comma |
 
 ## Notes
 
@@ -152,4 +153,5 @@ If any item on this list (or a clear equivalent) appears in existing copy or in 
 - “Train your nervous system for life” remains pending review. Prefer “train your frame” or “strengthen your frame.”
 - Do not use the phrase “left earbud” (or “your left earbud”) in marketing copy of any kind. Reserve “the left earbud” exclusively for technical documentation, knowledge-base articles, and user guides, and only when the text is explicitly covering setup, spraying saline, or troubleshooting.
 - Never-say items (drugs, pills, supplements, prescription) must be flagged on sight in any draft or existing page, with a replacement proposed that avoids the category entirely.
+- Use the Oxford comma in all lists of three or more items. It is standard for clarity.
 - All customer-facing copy still goes through human review. Constraints.yaml overrides this file.
