@@ -54,6 +54,52 @@ Dryness is scoped. On Frames and other low-text social formats, copy should be a
   - Product terms and controls: come after the mechanism. Define or avoid “session,” “signal,” mode names, and similar terms until the outcome and mechanism are clear.
   - Stay inside constraints.yaml. Supporting outcomes (calm, better sleep quality, focus) may appear after the primary message; they do not lead.
 
+## Marketing copy register
+
+Applies to homepage hero and section heads, ads, store listings, email subject + preview, landing above-the-fold, and social captions that sell.
+
+Prefer outcome or benefit language over feature description. State what the product does only after the reader has the result, and only in one plain sentence. Feature-first constructions are reserved for support content, setup guides, and lower-page explanatory blocks.
+
+Negative example (dry, descriptive style to avoid on these surfaces):  
+“Xen delivers gentle pulses to your vagus nerve through your left ear to deliver nervous system regulation during daily activities.”
+
+Positive direction (matches approved sample): lead with the frame or outcome, then one mechanism line, then the product as the means.
+
+**Headlines**  
+Short, clever, sentence case, with terminal punctuation when it helps the rhythm. Include one familiar element when it occurs naturally: a light play on a common phrase, a call-and-response, or a concrete daily anchor. No forced puns. No title case.
+
+**Body copy**  
+Longer sentences are allowed when they carry information, not padding. Structure when a block needs more than one sentence:
+
+1. Brief statement of what the product does (plain mechanism).  
+2. Descriptive claim immediately followed by the aspirational result for the user.  
+3. Optional close: two or three specific ordinary moments or actions now available.
+
+**Rhetorical devices**  
+Light use of devices from *The Elements of Eloquence* (Forsyth) is preferred when they sharpen the line without becoming decorative: call and response, antithesis, polyptoton, rule of threes, and short concrete lists. These sit inside the existing light-edge attribute. Use them to set up a benefit or contrast; do not use them as the main content. Rule of threes applies to problems, features, benefits, or actions (“lets you a, b, and c”).
+
+Stay inside the conversion sequence already defined above. Use approved primary messages from messaging.md for the outcome line. Treat “frame” as established after first use. Concrete day-parts and ordinary activities are preferred over abstract states.
+
+Reference sample (approved lines for marketing use; reuse or close variants permitted):
+
+Your nervous system shouldn’t be so nervous.  
+Your nervous system is the frame through which you experience life. Xen uses gentle vagus stimulation—either through music or silent, rhythmic patterns—to train and regulate your nervous system any time of day, all in a discreet, pocket-friendly device.
+
+Train your frame with Neuvana Xen.
+
+Just 15 minutes a day.  
+Plug it into any part of your routine.  
+Pocket and purse-friendly, Xen accompanies any activity in any environment without drawing attention. Take your daily 15 minutes wherever your day goes, from first coffee to lights out.
+
+Harness the power of music with Xen.  
+You can play your favorite music from any app during a session. Xen will sync to the beat and deliver signal to your vagus nerve in rhythm, training your frame while you groove.
+
+Start quick, or go custom.  
+Download the app on your Apple or Android smartphone, connect your Xen via bluetooth, and choose your session.
+
+Be more resilient, less reactive.  
+Unregulated stress weakens your nervous system’s signal, like Wi-Fi going through walls. Xen resets and trains your nervous system to be more efficient and improve your signal strength, meaning you can handle life’s stress easier.
+
 ## Production lines (use as-is or close)
 
 - Your nervous system doesn’t need to be so nervous.
